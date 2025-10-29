@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlite-utils
+python-jose
+passlib[bcrypt]
+jinja2
+websockets
